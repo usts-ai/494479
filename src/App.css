@@ -1,0 +1,11 @@
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+nav a:hover .nav-underline {
+  transform: scaleX(1);
+}

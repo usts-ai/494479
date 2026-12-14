@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap");
+
+:root {
+  --wl-navy: #0a2540;
+  --wl-turquoise: #40e0d0;
+  --wl-sky: #00bfff;
+  --wl-sand: #deb887;
+  --wl-orange: #ffa500;
+  --wl-white: #ffffff;
+  --wl-mist: #f7fbfd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Manrope, system-ui, sans-serif;
+  background: var(--wl-mist);
+  color: var(--wl-navy);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: #40e0d0;
+  color: #0a2540;
+}
+
+.font-display {
+  font-family: Syne, system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: Manrope, system-ui, sans-serif;
+}
